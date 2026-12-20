@@ -11,3 +11,16 @@ wheels/
 log/
 checkpoints/
 Assignment_1.pdf
+
+# Local files
+.DS_Store
+.env
+.env.*
+!.env.example
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+
+# Local files
+slurm-*.out
+/checkpoints/
